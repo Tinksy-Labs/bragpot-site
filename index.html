@@ -1,0 +1,447 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bragpot: your FPL mini-league, sorted</title>
+    <meta
+      name="description"
+      content="Live mini-league tables, rival comparisons and an optional pot tracker. An unofficial FPL companion for Android and iOS."
+    />
+    <meta name="theme-color" content="#2f5bff" />
+    <link rel="icon" href="assets/favicon.png" />
+    <link rel="stylesheet" href="assets/site.css" />
+  </head>
+  <body>
+    <div class="hero">
+      <header class="wrap top">
+        <a class="logo" href="./"
+          ><span class="mark"
+            ><svg viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3M4 22h16M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1zM6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3"
+              /></svg></span
+          >bragpot</a
+        ><a class="pill" href="privacy/">Privacy</a>
+      </header>
+      <main class="wrap hero-grid">
+        <div class="pitch">
+          <h1>Your <span>mini-league,</span> sorted.</h1>
+          <p>
+            See who’s winning while the matches are still on, how you compare with your rivals, and
+            who’s chipped in to the pot.
+          </p>
+          <ul class="stores">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"
+                /></svg
+              ><span>Coming soon to<b>Google Play</b></span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"
+                /></svg
+              ><span>Coming soon to<b>the App Store</b></span>
+            </li>
+          </ul>
+        </div>
+        <figure class="phone" aria-label="Example of the live gameweek screen">
+          <div class="screen">
+            <p class="screen-title">Gameweek 12</p>
+            <div class="score">
+              <div class="score-top">
+                <p>Your live score<b>64</b></p>
+                <p>
+                  Live rank<b>1st <small>▲1</small></b>
+                </p>
+              </div>
+              <dl>
+                <div>
+                  <dt>Players left</dt>
+                  <dd>3 of 11</dd>
+                </div>
+                <div>
+                  <dt>Captain</dt>
+                  <dd>26 pts</dd>
+                </div>
+                <div>
+                  <dt>Bonus</dt>
+                  <dd>+5 prov.</dd>
+                </div>
+              </dl>
+            </div>
+            <table class="card">
+              <thead>
+                <tr>
+                  <th scope="col">#</th>
+                  <th scope="col">Manager</th>
+                  <th scope="col">Left</th>
+                  <th scope="col">GW</th>
+                  <th scope="col">Total</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr class="you">
+                  <td>1 <small class="pos">▲1</small></td>
+                  <td>You</td>
+                  <td>3</td>
+                  <td>64</td>
+                  <td>712</td>
+                </tr>
+                <tr>
+                  <td>2 <small class="neg">▼1</small></td>
+                  <td>Priya</td>
+                  <td>1</td>
+                  <td>58</td>
+                  <td>711</td>
+                </tr>
+                <tr>
+                  <td>3 <small class="pos">▲1</small></td>
+                  <td>Tom</td>
+                  <td>2</td>
+                  <td>71</td>
+                  <td>694</td>
+                </tr>
+                <tr>
+                  <td>4 <small class="neg">▼1</small></td>
+                  <td>Marcus</td>
+                  <td>4</td>
+                  <td>39</td>
+                  <td>673</td>
+                </tr>
+                <tr>
+                  <td>5 <small>–</small></td>
+                  <td>Elena</td>
+                  <td>2</td>
+                  <td>45</td>
+                  <td>657</td>
+                </tr>
+                <tr>
+                  <td>6 <small>–</small></td>
+                  <td>Dev</td>
+                  <td>0</td>
+                  <td>52</td>
+                  <td>653</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </figure>
+      </main>
+    </div>
+
+    <section class="rivals">
+      <div class="wrap">
+        <div class="rivals-top">
+          <h2>Bragging rights, with receipts</h2>
+          <p>
+            Put your season next to anyone in your league and see exactly where the gap comes from.
+            Track up to 10 rivals, even ones outside your leagues.
+          </p>
+        </div>
+        <div class="tally">
+          <p>You<b>712</b></p>
+          <p class="gap">18 points clear</p>
+          <p>Tom<b>694</b></p>
+        </div>
+        <table class="duel">
+          <thead class="sr">
+            <tr>
+              <th scope="col">You</th>
+              <th scope="col">Stat</th>
+              <th scope="col">Tom</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="l best"><span class="bar" style="width: 100%"></span><b>59.3</b></td>
+              <th scope="row">Avg per GW</th>
+              <td class="r"><span class="bar" style="width: 97%"></span><b>57.8</b></td>
+            </tr>
+            <tr>
+              <td class="l"><span class="bar" style="width: 88%"></span><b>118</b></td>
+              <th scope="row">Captain points</th>
+              <td class="r best"><span class="bar" style="width: 100%"></span><b>134</b></td>
+            </tr>
+            <tr>
+              <td class="l best"><span class="bar" style="width: 74%"></span><b>71</b></td>
+              <th scope="row">Bench points</th>
+              <td class="r"><span class="bar" style="width: 100%"></span><b>96</b></td>
+            </tr>
+            <tr>
+              <td class="l best"><span class="bar" style="width: 25%"></span><b>−4</b></td>
+              <th scope="row">Points lost to hits</th>
+              <td class="r"><span class="bar" style="width: 100%"></span><b>−16</b></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="wrap pot">
+      <div class="pot-copy">
+        <h2>Drop the pot in the group chat</h2>
+        <p>
+          Note who’s chipped in and choose how the prizes are shared. Bragpot works out where they’d
+          go if the season ended today, and turns it into a picture to send.
+        </p>
+        <p class="note">
+          Bragpot only keeps the record. It never holds or moves money. No pot in your league?
+          Switch it off and it disappears from the app.
+        </p>
+      </div>
+      <figure class="chat" aria-label="Example group chat with a shared pot picture">
+        <p class="msg"><b>Tom</b>go on then, who’s top</p>
+        <div class="share">
+          <div class="share-head">
+            <p><span>The Sunday League</span><span>GW12</span></p>
+            <h3>If it ended today</h3>
+            <p>Pot £160 · 8 of 8 in</p>
+          </div>
+          <table>
+            <tbody>
+              <tr>
+                <th scope="row">
+                  <span class="mark" role="img" aria-label="1st"
+                    ><svg viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M10 14.66V17a1 1 0 0 1-1 1 2 2 0 0 0-2 2v2M14 14.66V17a1 1 0 0 0 1 1 2 2 0 0 1 2 2v2M17.916 10H19.5A2.5 2.5 0 0 0 22 7.5V5a1 1 0 0 0-1-1h-3M4 22h16M6 9a6 6 0 0 0 12 0V3a1 1 0 0 0-1-1H7a1 1 0 0 0-1 1zM6.084 10H4.5A2.5 2.5 0 0 1 2 7.5V5a1 1 0 0 1 1-1h3"
+                      /></svg
+                  ></span>
+                </th>
+                <td>You</td>
+                <td>£80</td>
+              </tr>
+              <tr>
+                <th scope="row">2nd</th>
+                <td>Priya</td>
+                <td>£40</td>
+              </tr>
+              <tr>
+                <th scope="row">3rd</th>
+                <td>Tom</td>
+                <td>£20</td>
+              </tr>
+              <tr>
+                <th scope="row">Nov lead</th>
+                <td>Elena</td>
+                <td>£20</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="msg"><b>Priya</b>by ONE point</p>
+        <p class="msg"><b>Marcus</b>nobody screenshot this</p>
+      </figure>
+    </section>
+
+    <section class="wrap more">
+      <h2>There’s always another table to be top of</h2>
+      <div class="tiles">
+        <article class="card wide">
+          <h3>Who’s still holding a chip</h3>
+          <p>Every manager’s chips, played or waiting.</p>
+          <div class="scroll" tabindex="0" role="region" aria-label="Example chips table">
+            <table class="chips">
+              <thead>
+                <tr>
+                  <th><span class="sr">Manager</span></th>
+                  <th scope="col">Wildcard</th>
+                  <th scope="col">Free Hit</th>
+                  <th scope="col">Bench Boost</th>
+                  <th scope="col">Triple Captain</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">You</th>
+                  <td><span class="used">GW6</span></td>
+                  <td><span class="ready">Left</span></td>
+                  <td><span class="used">GW9</span></td>
+                  <td><span class="ready">Left</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Priya</th>
+                  <td><span class="used">GW4</span></td>
+                  <td><span class="used">GW11</span></td>
+                  <td><span class="ready">Left</span></td>
+                  <td><span class="ready">Left</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Tom</th>
+                  <td><span class="used">GW8</span></td>
+                  <td><span class="ready">Left</span></td>
+                  <td><span class="ready">Left</span></td>
+                  <td><span class="used">GW10</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Marcus</th>
+                  <td><span class="ready">Left</span></td>
+                  <td><span class="ready">Left</span></td>
+                  <td><span class="ready">Left</span></td>
+                  <td><span class="ready">Left</span></td>
+                </tr>
+                <tr>
+                  <th scope="row">Elena</th>
+                  <td><span class="used">GW3</span></td>
+                  <td><span class="ready">Left</span></td>
+                  <td><span class="used">GW7</span></td>
+                  <td><span class="used">GW12</span></td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </article>
+        <article class="card">
+          <h3>Win the month</h3>
+          <p>Season, this week, or any month so far.</p>
+          <div class="month">November</div>
+          <table class="mini">
+            <tbody>
+              <tr>
+                <td>1</td>
+                <th scope="row">Elena</th>
+                <td>191</td>
+              </tr>
+              <tr class="you">
+                <td>2</td>
+                <th scope="row">You</th>
+                <td>186</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <th scope="row">Dev</th>
+                <td>171</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+        <article class="card">
+          <h3>Head-to-head, too</h3>
+          <p>Top on points. Second on fixtures.</p>
+          <table class="mini">
+            <thead>
+              <tr>
+                <th scope="col">#</th>
+                <th scope="col">Manager</th>
+                <th scope="col">W–D–L</th>
+                <th scope="col">Pts</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <th scope="row">Marcus</th>
+                <td>8–1–3</td>
+                <td>25</td>
+              </tr>
+              <tr class="you">
+                <td>2</td>
+                <th scope="row">You</th>
+                <td>7–2–3</td>
+                <td>23</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <th scope="row">Elena</th>
+                <td>6–1–5</td>
+                <td>19</td>
+              </tr>
+            </tbody>
+          </table>
+        </article>
+        <article class="card wide">
+          <h3>Your season, explained</h3>
+          <p>Your league rank week by week, and where the points came from.</p>
+          <div class="season">
+            <div>
+              <svg
+                viewBox="0 0 320 100"
+                role="img"
+                aria-label="Example league rank rising from 5th to 1st over 12 gameweeks"
+              >
+                <polyline
+                  points="8.0,74 35.6,90 63.3,58 90.9,58 118.5,42 146.2,58 173.8,26 201.5,42 229.1,42 256.7,26 284.4,26 312.0,10"
+                />
+                <circle cx="312" cy="10" r="5" />
+              </svg>
+              <p class="axis"><span>GW1 · 5th</span><span>GW12 · 1st</span></p>
+            </div>
+            <dl>
+              <div class="gk">
+                <dt>GK</dt>
+                <dd>58</dd>
+                <i style="width: 22%"></i>
+              </div>
+              <div class="def">
+                <dt>DEF</dt>
+                <dd>171</dd>
+                <i style="width: 66%"></i>
+              </div>
+              <div class="mid">
+                <dt>MID</dt>
+                <dd>259</dd>
+                <i style="width: 100%"></i>
+              </div>
+              <div class="fwd">
+                <dt>FWD</dt>
+                <dd>106</dd>
+                <i style="width: 41%"></i>
+              </div>
+            </dl>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="start">
+      <div class="wrap">
+        <h2>All it needs is your manager&nbsp;ID</h2>
+        <p class="url">fantasy.premierleague.com/entry/<b>1029384</b>/event/12</p>
+        <div class="start-foot">
+          <p>
+            Log in on the FPL website, open the Points tab and copy the number from the address bar.
+            Bragpot finds your private leagues from there, and never asks for your password.
+          </p>
+          <ul class="stores">
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M22.018 13.298l-3.919 2.218-3.515-3.493 3.543-3.521 3.891 2.202a1.49 1.49 0 0 1 0 2.594zM1.337.924a1.486 1.486 0 0 0-.112.568v21.017c0 .217.045.419.124.6l11.155-11.087L1.337.924zm12.207 10.065l3.258-3.238L3.45.195a1.466 1.466 0 0 0-.946-.179l11.04 10.973zm0 2.067l-11 10.933c.298.036.612-.016.906-.183l13.324-7.54-3.23-3.21z"
+                /></svg
+              ><span>Coming soon to<b>Google Play</b></span>
+            </li>
+            <li>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701"
+                /></svg
+              ><span>Coming soon to<b>the App Store</b></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <footer class="wrap">
+      <div class="disclaimer">
+        <p>
+          Pots are optional and agreed between league members, who handle any money themselves,
+          following their local laws. Bragpot only keeps records: it never handles money or runs
+          competitions. Amounts shown are for information only.
+        </p>
+        <p>
+          Bragpot is unofficial and is not affiliated with or endorsed by the Premier League.
+          Leagues and names shown are examples.
+        </p>
+      </div>
+      <p>© 2026 Tinksy Labs</p>
+      <nav>
+        <a href="privacy/">Privacy policy</a><a href="mailto:hello@tinksylabs.tech">Contact</a>
+      </nav>
+    </footer>
+  </body>
+</html>
